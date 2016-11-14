@@ -1,1 +1,1 @@
-Welcome to the trip-application wiki!
+# Welcome to the trip-application wiki!
